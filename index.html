@@ -3259,6 +3259,122 @@ header.band{position:relative;overflow:hidden;padding-bottom:calc(clamp(22px,3.6
 header.band::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:var(--hero-rule)}
 @media print{.sitemast{display:none}}
 </style>
+<style id="skin">
+/* The Screen's new look, to match inkindstandard.org's redesign of December 2026. Looks only: no word, data or script changes. Screens only; paper keeps the print styles. */
+@font-face{font-family:"Atkinson Hyperlegible Next";font-weight:200 800;font-display:swap;src:url("fonts/AtkinsonHyperlegibleNext-wght.woff2") format("woff2")}
+@media screen{
+:root{--sans:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;--card:#ECEAD0;--tray:#F6F5E9;--ctl-line:#20234D;--gut:clamp(20px,4.45vw,64px);
+ --mark:#0069E8;--btn:#20234D;--btnk:#FFFFFF;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}
+:root[data-theme="dark"]{--card:#2A2E62;--tray:#262A5A;--ctl-line:#CDD5EA;--hero:#20234D;--mark:#FFD700;--btn:#FFD700;--btnk:#15173A;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#2A2E62;--tray:#262A5A;--ctl-line:#CDD5EA;--hero:#20234D;--mark:#FFD700;--btn:#FFD700;--btnk:#15173A;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}}
+body{font-size:17px;line-height:1.5;padding-inline:var(--gut)}
+.wrap{max-width:1440px;gap:0}
+.sitemast{margin:-28px calc(-1*var(--gut)) 0;padding:18px var(--gut);border-bottom:0}.sitemast-in{max-width:1440px}
+.sitebrand .sb-name{font-size:25px;font-weight:800;letter-spacing:-.01em}.sitebrand .sb-sub{text-transform:none;letter-spacing:0;font-size:16px}
+.theme{border-radius:0;border:2px solid #fff;padding:0;gap:0}.theme button{border-radius:0;font-size:16px}
+h1,h2,h3{font-weight:800;letter-spacing:-.02em}
+/* opening */
+header.band{border:0;border-radius:0;margin-inline:calc(-1*var(--gut));padding:64px var(--gut) 0;gap:0;background:var(--hero)}
+header.band::after{display:none}
+header.band h1,header.band .lede,header.band .asof{max-width:min(100%,900px)}
+header.band .eyebrow{font:500 18px/1.4 var(--sans);letter-spacing:0;text-transform:none;margin-bottom:14px;color:var(--ink2)}
+header.band h1{font-size:clamp(42px,5.1vw,74px);line-height:1;letter-spacing:-.03em;font-weight:800}
+header.band .lede{font-size:clamp(19px,1.6vw,22px);line-height:1.45;order:2;margin-top:22px}
+header.band .asof{font-size:16px;order:3;margin:16px 0 44px}
+.homes{order:4;margin:0 calc(-1*var(--gut));gap:0;background:#0069E8}
+.home{border:0;background:none;border-radius:0;padding:30px 28px 34px;gap:9px}
+.home .hk{font-size:25px;font-weight:800;letter-spacing:-.015em;color:inherit;gap:12px}.home .hk svg{width:32px;height:32px;color:inherit}.home p{font-size:17px;color:inherit}
+.home,.home p{color:#FFFFFF}.home+.home{border-left:2px solid rgba(255,255,255,.55)}
+.home:first-child{padding-left:var(--gut)}
+/* the four sections */
+.tabs{margin-inline:calc(-1*var(--gut));padding:0 var(--gut);gap:0;background:var(--bg);border-bottom:3px solid var(--ink);box-shadow:none}
+.tabs button[role="tab"]{border:0;border-radius:0;background:transparent;font-size:21px;font-weight:800;min-height:72px;letter-spacing:-.01em;box-shadow:none}
+.tabs button[role="tab"]:hover{background:var(--card)}
+.tabs button[role="tab"][aria-selected="true"]{background:var(--ink);color:var(--bg);box-shadow:none}
+.navmenu{border-radius:0;border:3px solid var(--ink);box-shadow:none;padding:8px}.navmenu [role="menuitem"]{border-radius:0;font-size:18px}.navmenu .nmh{text-transform:none;letter-spacing:0;font-size:16px}
+/* choosing */
+.controls{border:0;border-radius:0;margin-inline:calc(-1*var(--gut));padding:34px var(--gut) 36px;background:var(--card);gap:20px 28px}
+.field label,.q legend{text-transform:none;letter-spacing:0;font-size:18px;font-weight:700;color:var(--ink)}
+select{font-size:20px;font-weight:600;border:2px solid var(--ctl-line);border-radius:0;padding:14px 12px;min-height:58px;background:var(--bg)}
+.plink,.linkbtn{font-size:17px!important}
+.step,.mapcard,.key{border:0;border-radius:0;background:transparent;padding:0}
+.main{gap:0}.layout{gap:0}
+.step{gap:16px;padding-block:64px}
+.step>.stepno:first-child{background:none;color:var(--ink);box-shadow:none;border-radius:0;padding:0;margin:0;font-size:20px;font-weight:700;letter-spacing:0}
+.step>.stepno .sn,.step>.stepno .sn3{color:var(--bg);background:var(--ink);padding:5px 11px 6px;margin-right:4px;display:inline-block}
+#s1h{font-size:30px!important;font-weight:800!important;letter-spacing:-.02em!important;line-height:1.2!important}
+.step>h2{font-size:clamp(32px,3.5vw,50px);line-height:1.05;letter-spacing:-.024em;max-width:18em}
+.note,.sb180,.agg,details,.key,.listhint{font-size:17px}.step>.note,.step>.sb180,.step>.listhint{max-width:46em}
+.sb180{border-left:8px solid var(--mark);border-radius:0;background:var(--tray);padding:20px 24px;max-width:52em!important}
+.startnote{border:0;border-radius:0;background:var(--card);padding:26px 28px;font-size:20px;line-height:1.4}.startnote .note{margin-top:8px}
+/* the map */
+.mapcard{gap:14px}.mapcard h2{font-size:24px!important;line-height:1.15}.legend{font-size:17px;gap:8px 22px}.legend i{width:20px;height:20px;border-radius:0}.clist{font-size:17px}
+.ptbtn,.sadd{border:2px solid var(--ink);border-radius:0;color:var(--ink);font-size:17px;font-weight:700;min-height:48px;padding:10px 18px}
+.ptbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+#statecard{display:grid}
+/* square corners, as on the site; round things that are meant to be round stay round */
+.wrap *:not(.dot):not(.info):not(.cnt):not(input[type=radio]),.wrap *::before{border-radius:0}
+.wrap .step *:not(.dot):not(.info):not(input),.wrap .navmenu *{border-radius:0!important}
+.learn{max-width:none;gap:14px;padding-block:56px}.learn .lgh{background:none!important;color:var(--ink);box-shadow:none;padding:0;margin:0 0 4px;font-size:34px;font-weight:800;letter-spacing:-.02em}.lgrp+.lgrp{margin-top:34px}
+.learn .lkey{border:0;background:var(--card);padding:18px 22px;font-size:17px;max-width:1000px}.learn .lkey>summary{font-size:20px;font-weight:700}
+.item .dn{font-size:16.5px;border:0;padding:0}.secfold{border:2px solid var(--ink)!important;font-size:16px!important}
+.step .note,.step li,.step p{font-size:max(16px,1em)}
+/* the items */
+.sb180 .linkbtn{text-align:left}
+.step details>summary,.mapcard details>summary,details.out>summary,details.secnote>summary,details.record>summary,details.cityrec>summary{font-size:18px;font-weight:700}
+details.secnote,details.cityrec,details.mdpd{border:0;border-radius:0;background:var(--card);padding:14px 18px}
+.item details.done>summary{font-size:16.5px}.lanehead .dgc,.lanetabs .lc{font-size:16px!important}
+details.rfwrap{border:0;border-radius:0;background:var(--card);padding:16px 20px}details.rfwrap>summary{font-size:19px;font-weight:700}
+.opts label{border-radius:0;font-size:17px}
+.lanetabs button{border:2px solid var(--ink);border-radius:0;background:transparent;font-size:17px;padding:12px 16px}.lanetabs button[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lanehead{margin-top:26px;align-items:center}.lanehead h3{font-size:29px;letter-spacing:-.02em}
+.lanehead .lnav button{border-radius:0;border:0;background:var(--btn);color:var(--btnk);width:48px;height:48px;font-size:24px}
+.lane{background:transparent;border-radius:0;padding:0 0 18px;gap:22px}
+.lane>.item{flex:0 0 min(416px,88%)}
+.item,.item.muted{border:0;border-radius:0;background:var(--card);padding:0 26px 26px;gap:14px}
+.item::before{left:0;right:0;top:0;bottom:auto;width:auto;height:12px;border-radius:0}
+.item .top{border:0;padding:34px 0 0;gap:12px}.item .sec{text-transform:none;letter-spacing:0;font-size:16px;font-weight:500}
+.item h3{font-size:27px;line-height:1.1;letter-spacing:-.018em;margin-top:8px}
+.item .verdict,.pl,.rate{border-radius:0;font-size:16.5px;font-weight:700;padding:6px 11px}.item .vsub{font-size:16px}
+.item p.lead{font-size:18.5px;line-height:1.45;order:1;color:var(--ink)}
+.item .plain{order:2}.item .hnote{order:3;font-size:16.5px;border-left-width:4px;border-color:var(--ink);padding-left:13px}.item .ev{order:4;font-size:16.5px}.item .done{order:5;font-size:16.5px}.item .act{order:6;margin-top:auto;align-self:end}.item .morebody{order:7}
+.item .ev .evd i{width:11px;height:11px;border-radius:0}
+.morebtn,.pick{border:2px solid var(--ink);border-radius:0;background:transparent;color:var(--ink);font-size:17px;min-height:48px;padding:10px 16px}.pick input{width:21px;height:21px}
+.pick:has(input:checked){background:var(--btn);border-color:var(--btn);color:var(--btnk)}
+.candhead h3{font-size:clamp(28px,3vw,42px);line-height:1.05}.candhead .stepno,.blockedgrp .stepno{text-transform:none;letter-spacing:0;font-size:18px}
+button:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible,path:focus-visible{outline:4px solid var(--mark);outline-offset:3px}
+}
+@media screen and (min-width:901px){
+.layout{grid-template-columns:minmax(0,1fr) minmax(0,620px);grid-template-rows:auto 1fr;column-gap:64px}
+header.band{background-image:url("star8.svg");background-repeat:no-repeat;background-size:350px 350px;background-position:right var(--gut) top 30px}
+.main,aside{display:contents}
+#sec-gate{grid-column:1;grid-row:1;align-self:start;padding-bottom:24px}
+#statecard{grid-column:1;grid-row:2;align-self:start;padding-bottom:56px}#statecard h3{font-size:24px}
+#mapcard{grid-column:2;grid-row:1/3;padding-block:60px 56px;align-self:start}
+#readybox{grid-column:1/3;grid-row:3}
+#sec-items{grid-column:1/3;grid-row:4;border-top:3px solid var(--ink)}
+}
+/* middle widths: a smaller star, and the words stay clear of it (added by the Core, 17 December 2026) */
+@media screen and (min-width:901px) and (max-width:1399px){
+header.band{background-size:260px 260px}
+header.band .eyebrow,header.band h1,header.band .lede,header.band .asof{max-width:min(calc(100% - 300px),900px)}
+}
+@media screen and (max-width:900px){
+header.band{padding-top:30px}.homes{grid-template-columns:1fr}.home+.home{border-left:0;border-top:2px solid rgba(255,255,255,.55)}.home{display:grid;padding:20px var(--gut) 22px}.home .hk{display:flex;font-size:22px}.home .hkc{display:none}.home p{display:block;font-size:17px}
+.tabs{padding:0}.tabs button[role="tab"]{font-size:16px;min-height:62px}.step{padding-block:44px}.mapcard{padding-bottom:36px}#s1h{font-size:25px!important}.item{padding:0 20px 22px}.item h3{font-size:24px}.sb180{padding:16px 18px}.sitebrand .sb-name{font-size:21px}
+}
+/* from the independent check, 17 December 2026 */
+@media screen{
+.pick:has(input:focus-visible){outline:4px solid var(--mark);outline-offset:3px}
+.item.muted{background:var(--bg);outline:2px dashed var(--muted);outline-offset:-2px}
+.item:has(input[data-pick]:checked){box-shadow:inset 0 0 0 3px var(--ink)}
+.tabs button[role="tab"]:focus-visible{outline:4px solid var(--mark);outline-offset:-5px}
+.lanehead{margin-bottom:12px}
+}
+@media screen and (min-width:901px) and (max-width:1399px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:40px}}
+@media screen and (max-width:900px){header.band .asof{order:2;margin:16px 0 0}header.band .lede{order:3;margin-bottom:36px}}
+@media screen and (forced-colors:active){.item,.item.muted,.controls,.lanehead .lnav button,.tabs button[role="tab"]{border:1px solid CanvasText}.tabs button[aria-selected="true"],.lanetabs button[aria-selected="true"],.ptbtn[aria-pressed="true"]{forced-color-adjust:none;background:Highlight;color:HighlightText}}
+</style>
 <script>
 /* The color theme switch, the same Light, Dark and Device choice as on inkindstandard.org. Without this script the Screen follows the device. */
 (function(){
