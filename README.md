@@ -1,7 +1,15 @@
-# What Florida Counties Can Do About a Large Data Center
+# What a large project could bring, and what local governments can do
 
-A free public guide to what Florida counties can do when a large data center is proposed: county standards, mitigation of measured impacts, county land leases, and private community agreements. It is published with the Model Instruments for Data Center Development in Florida Counties, a set of citizen-prepared model instruments for Florida counties.
+A free public guide, by state, at https://screen.inkindstandard.org. It shows what an automated factory, a data center or a logistics center could provide, where each item stands under that state's law, and what a county can and cannot do. It takes no side on whether any project should be approved, and it does not weigh what a project could provide against its effects.
 
-The model instruments and their methodology are deposited on Zenodo. Releases through 2026.2 were published as the Automation Resilience and Community Benefit Framework.
+**Published so far:** Florida, Georgia and South Carolina, each for three kinds of project: automated manufacturing, data centers and logistics. Records of what counties and cities have done cover only data centers in Florida.
 
-Citizen-prepared. Not legal advice. Not reviewed by a lawyer. AI tools help draft and check this guide; the founder of In-Kind Standard, which publishes it, sets the design and decides what is published. A county should rely on its own attorney before acting on anything here.
+**Planned next:** California, Indiana, Michigan, New York, North Carolina, Ohio and Texas, together, once each state's law is read, a second check made with AI tools is finished and the founder decides to publish them. No date is set.
+
+**The whole plan:** every state, the District of Columbia and the five inhabited territories, and 18 kinds of project. Some parts of it may never be made, where the law leaves local governments little say.
+
+The guide follows the model documents published by In-Kind Standard, which are deposited on Zenodo. Each state's page links its own set.
+
+Prepared by In-Kind Standard · Citizen-prepared working draft · Not legal advice. No lawyer has reviewed it. AI tools help draft and check the work. The founder sets the design and decides what is published. A county should rely on its own attorney before acting on anything here.
+
+To suggest a correction: contact@inkindstandard.org
