@@ -4,7 +4,7 @@ A free public guide, by state, at https://screen.inkindstandard.org. It shows wh
 
 **Published so far:** Florida, Georgia and South Carolina, each for three kinds of project: automated manufacturing, data centers and logistics. Records of what counties and cities have done cover only data centers in Florida.
 
-**Planned next:** California, Indiana, Michigan, New York, North Carolina, Ohio and Texas, together, once each state's law is read, a second check made with AI tools is finished and the founder decides to publish them. No date is set.
+**Planned next:** California, Indiana, Michigan, New York, North Carolina, Ohio and Texas, together, once each state's law is read and checked and the founder decides to publish them. No date is set.
 
 **The whole plan:** every state, the District of Columbia and the five inhabited territories, and 18 kinds of project. Some parts of it may never be made, where the law leaves local governments little say.
 
