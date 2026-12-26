@@ -13,3 +13,4 @@ The guide follows the model documents published by In-Kind Standard, which are d
 Prepared by In-Kind Standard · Citizen-prepared working draft · Not legal advice. No lawyer has reviewed it. AI tools help draft and check the work. The founder sets the design and decides what is published. A county should rely on its own attorney before acting on anything here.
 
 To suggest a correction: contact@inkindstandard.org
+
