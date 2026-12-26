@@ -123,7 +123,7 @@ aside{display:grid;gap:14px;position:sticky;top:calc(env(safe-area-inset-top,0px
 .tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12.5px;padding:5px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-120%);opacity:0}
 .key{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:16px;display:grid;gap:8px;font-size:13px;color:var(--ink2)}
 .key div{display:flex;gap:10px;align-items:baseline}
-.key .verdict{flex:none;white-space:normal;max-width:45%}.key div>span:not(.verdict){min-width:0}
+.key .rate,.key .info{flex:none}.key .verdict{flex:none;white-space:normal;max-width:45%}.key div>span:not(.verdict){min-width:0}
 @media (max-width:420px){.key div{flex-direction:column;gap:4px}.key .verdict{max-width:100%}}
 .dskey{grid-column:1/-1;min-width:0}.dskey div{display:block}
 header.band{background:var(--hero);color:var(--hero-ink);border:1px solid var(--hero-line);border-radius:14px;padding:clamp(22px,4vw,40px) clamp(20px,4vw,40px);display:grid;gap:12px}
@@ -3362,13 +3362,13 @@ header.band::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;back
 /* The Screen's new look, to match inkindstandard.org's redesign of December 2026. Looks only: no word, data or script changes. Screens only; paper keeps the print styles. */
 @font-face{font-family:"Atkinson Hyperlegible Next";font-weight:200 800;font-display:swap;src:url("../fonts/AtkinsonHyperlegibleNext-wght.woff2") format("woff2")}
 @media screen{
-:root{--sans:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;--card:#ECEAD0;--tray:#F6F5E9;--ctl-line:#20234D;--gut:clamp(20px,4.45vw,64px);
+:root{--sans:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif;--card:#ECEAD0;--tray:#F6F5E9;--ctl-line:#20234D;--gut:max(clamp(20px,4.45vw,64px),calc((100vw - 1440px)/2));
  --mark:#0069E8;--btn:#20234D;--btnk:#FFFFFF;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}
 :root[data-theme="dark"]{--card:#2A2E62;--tray:#262A5A;--ctl-line:#CDD5EA;--hero:#20234D;--mark:#FFD700;--btn:#FFD700;--btnk:#15173A;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--card:#2A2E62;--tray:#262A5A;--ctl-line:#CDD5EA;--hero:#20234D;--mark:#FFD700;--btn:#FFD700;--btnk:#15173A;--sh-1:none;--sh-2:none;--sh-3:none;--sh-in:none;--cs:none;--cs-hi:none;--edge:transparent}}
 body{font-size:17px;line-height:1.5;padding-inline:var(--gut)}
-.wrap{max-width:1440px;gap:0}
-.sitemast{margin:-28px calc(-1*var(--gut)) 0;padding:18px var(--gut);border-bottom:0}.sitemast-in{max-width:1440px}
+.wrap{max-width:none;gap:0}
+.sitemast{margin:-28px calc(-1*var(--gut)) 0;padding:18px var(--gut);border-bottom:0}.sitemast-in{max-width:none}
 .sitebrand .sb-name{font-size:25px;font-weight:800;letter-spacing:-.01em}.sitebrand .sb-sub{text-transform:none;letter-spacing:0;font-size:16px}
 .theme{border-radius:0;border:2px solid #fff;padding:0;gap:0}.theme button{border-radius:0;font-size:16px}
 h1,h2,h3{font-weight:800;letter-spacing:-.02em}
@@ -3380,11 +3380,11 @@ header.band .eyebrow{font:500 18px/1.4 var(--sans);letter-spacing:0;text-transfo
 header.band h1{font-size:clamp(42px,5.1vw,74px);line-height:1;letter-spacing:-.03em;font-weight:800}
 header.band .lede{font-size:clamp(19px,1.6vw,22px);line-height:1.45;order:2;margin-top:22px}
 header.band .asof{font-size:16px;order:3;margin:16px 0 44px}
-.homes{order:4;margin:0 calc(-1*var(--gut));gap:0;background:#0069E8}
+.homes{order:4;margin:0 calc(-1*var(--gut));padding-inline:max(0px,calc(var(--gut) - 64px));gap:0;background:#0069E8}
 .home{border:0;background:none;border-radius:0;padding:30px 28px 34px;gap:9px}
 .home .hk{font-size:25px;font-weight:800;letter-spacing:-.015em;color:inherit;gap:12px}.home .hk svg{width:32px;height:32px;color:inherit}.home p{font-size:17px;color:inherit}
 .home,.home p{color:#FFFFFF}.home+.home{border-left:2px solid rgba(255,255,255,.55)}
-.home:first-child{padding-left:var(--gut)}
+.home:first-child{padding-left:min(var(--gut),64px)}
 /* the four sections */
 .tabs{margin-inline:calc(-1*var(--gut));padding:0 var(--gut);gap:0;background:var(--bg);border-bottom:3px solid var(--ink);box-shadow:none}
 .tabs button[role="tab"]{border:0;border-radius:0;background:transparent;font-size:21px;font-weight:800;min-height:72px;letter-spacing:-.01em;box-shadow:none}
